@@ -10,7 +10,7 @@ Include [swagger-ui](https://github.com/swagger-api/swagger-ui) as Rails engine 
 
 Here's a list of things you might want to read:
 
-* [About](https://github.com/ZuzannaSt/swagger_ui_engine/wiki/About)
 * [Installation](https://github.com/ZuzannaSt/swagger_ui_engine/wiki/Installation)
 * [Config options](https://github.com/ZuzannaSt/swagger_ui_engine/wiki/Config-options)
 * [Example application](https://github.com/ZuzannaSt/swagger_ui_engine/wiki/Example-application)
+* [Problem definition](https://github.com/ZuzannaSt/swagger_ui_engine/wiki/Problem-definition)
