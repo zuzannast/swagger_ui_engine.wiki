@@ -1,4 +1,4 @@
-Here's an [example use of SwaggerUiEngine in Rails application(https://github.com/ZuzannaSt/swagger_ui_engine_example).
+Here's an [example use of SwaggerUiEngine in Rails application](https://github.com/ZuzannaSt/swagger_ui_engine_example).
 
 ## Versions
 
